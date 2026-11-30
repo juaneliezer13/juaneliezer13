@@ -1,8 +1,8 @@
 # ¡Hola! Soy Juan Eliezer Chirinos 👋
 
-**T.S.U. en Informática · Desarrollador Full Stack (+4 años) · Analista de Sistemas**
+**T.S.U. en Informática · Desarrollador Full Stack (+4 años)**
 
-Construyo aplicaciones web escalables, APIs, microservicios e integraciones de negocio. Con experiencia colaborando en proyectos para **Venezuela, Chile y EE. UU.** (e-commerce, logística, sistemas administrativos/financieros y telecomunicaciones), hoy enfoco mi trabajo en el **desarrollo de software con arquitectura limpia, Inteligencia Artificial, agentes y automatizaciones**.
+Construyo aplicaciones web escalables, APIs, microservicios e integraciones de negocio. Actualmente me encuentro desarrollando proyectos desde y para **Venezuela y LATAM** (e-commerce, logística, sistemas administrativos/financieros y telecomunicaciones), y hoy enfoco mi trabajo en el **desarrollo de software con arquitectura limpia, Inteligencia Artificial, agentes y automatizaciones**.
 
 ---
 
