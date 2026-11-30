@@ -15,17 +15,17 @@ Construyo aplicaciones web escalables, APIs, microservicios e integraciones de n
 
 ### 🚀 Proyectos Destacados
 
-#### ⚡ [BaiFa Power Tracking](https://tracking.baifa.com.ve) · [🎨 Ver Prototipo en Figma](https://layer-ethics-21492417.figma.site)
+#### ⚡ [BaiFa Power Tracking](https://tracking.baifa.com.ve)
 Sistema web de rastreo logístico y gestión técnica de generadores eléctricos industriales. Incluye panel administrativo, portal de clientes, tracking público en tiempo real por checkpoints y notificaciones automáticas.  
 *Stack: Laravel 12 · Nuxt 4 · Vuetify 3 · PostgreSQL · Docker · AWS EC2*
 
-| Panel de Control (Prototipo Figma) | Rastreo por Serial y Timeline (Prototipo Figma) |
+| Panel de Control | Rastreo por Serial y Timeline |
 | :---: | :---: |
-| [![BaiFa Prototipo Dashboard](https://raw.githubusercontent.com/juaneliezer13/baifa-docs/main/prototypes-and-screenshots/01_dashboard.png)](https://layer-ethics-21492417.figma.site) | [![BaiFa Prototipo Tracking](https://raw.githubusercontent.com/juaneliezer13/baifa-docs/main/prototypes-and-screenshots/07_rastrear_timeline_detalle.png)](https://layer-ethics-21492417.figma.site) |
+| [![BaiFa Dashboard](https://raw.githubusercontent.com/juaneliezer13/baifa-docs/main/prototypes-and-screenshots/01_dashboard.png)](https://tracking.baifa.com.ve) | [![BaiFa Tracking](https://raw.githubusercontent.com/juaneliezer13/baifa-docs/main/prototypes-and-screenshots/07_rastrear_timeline_detalle.png)](https://tracking.baifa.com.ve) |
 
 ---
 
-#### ✨ [Akami K-Beauty](https://akamikbeauty.com) · [🎨 Ver Prototipo en Figma](https://bottom-rapid-26566161.figma.site/)
+#### ✨ [Akami K-Beauty](https://akamikbeauty.com)
 Vitrina web y catálogo digital SPA de cosmética coreana con diseño editorial (*clean skincare*), Mini CMS integrado para gestión autónoma de inventario y cierre de pedidos asistido por WhatsApp Business.  
 *Stack: Vue 3 · TypeScript · Tailwind CSS · PHP 8.2 API · SQLite · Docker*
 
