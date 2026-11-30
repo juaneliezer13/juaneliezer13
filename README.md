@@ -1,5 +1,66 @@
-- 👋 Hi, I’m @juaneliezer13
-- 👀 I’m interested in Web development 
-- 🌱 I’m currently learning Nest.js
-- 💞️ I’m looking to collaborate on web projects
-- 📫 How to reach me juaneliezer13@gmail.com
+# ¡Hola! Soy Juan Eliezer Chirinos 👋
+
+**T.S.U. en Informática · Desarrollador Full Stack (+4 años) · Analista de Sistemas**
+
+Construyo aplicaciones web escalables, APIs, microservicios e integraciones de negocio. Con experiencia colaborando en proyectos para **Venezuela, Chile y EE. UU.** (e-commerce, logística, sistemas administrativos/financieros y telecomunicaciones), hoy enfoco mi trabajo en el **desarrollo de software con arquitectura limpia, Inteligencia Artificial, agentes y automatizaciones**.
+
+---
+
+### 🎯 En qué estoy enfocado
+- 🤖 **IA & Automatizaciones:** Flujos con agentes de IA, bots (WhatsApp Cloud API, bots ATC en Lua) y automatización de procesos.
+- 🏗️ **Desarrollo Full Stack & Arquitectura:** APIs y microservicios con **Laravel, NestJS, Node.js, TypeScript, Python, Vue.js / Nuxt** y **Flutter**.
+- 🐧 **Infraestructura & DevOps:** Despliegues en **AWS EC2, Docker, CI/CD**, administración **GNU/Linux** y bases de datos **PostgreSQL / MySQL / SQLite**.
+
+---
+
+### 🚀 Proyectos Destacados
+
+#### ⚡ [BaiFa Power Tracking](https://tracking.baifa.com.ve) · [🎨 Ver Prototipo en Figma](https://layer-ethics-21492417.figma.site)
+Sistema web de rastreo logístico y gestión técnica de generadores eléctricos industriales. Incluye panel administrativo, portal de clientes, tracking público en tiempo real por checkpoints y notificaciones automáticas.  
+*Stack: Laravel 12 · Nuxt 4 · Vuetify 3 · PostgreSQL · Docker · AWS EC2*
+
+| Panel de Control (Prototipo Figma) | Rastreo por Serial y Timeline (Prototipo Figma) |
+| :---: | :---: |
+| [![BaiFa Prototipo Dashboard](https://raw.githubusercontent.com/juaneliezer13/baifa-docs/main/prototypes-and-screenshots/01_dashboard.png)](https://layer-ethics-21492417.figma.site) | [![BaiFa Prototipo Tracking](https://raw.githubusercontent.com/juaneliezer13/baifa-docs/main/prototypes-and-screenshots/07_rastrear_timeline_detalle.png)](https://layer-ethics-21492417.figma.site) |
+
+---
+
+#### ✨ [Akami K-Beauty](https://akamikbeauty.com) · [🎨 Ver Prototipo en Figma](https://bottom-rapid-26566161.figma.site/)
+Vitrina web y catálogo digital SPA de cosmética coreana con diseño editorial (*clean skincare*), Mini CMS integrado para gestión autónoma de inventario y cierre de pedidos asistido por WhatsApp Business.  
+*Stack: Vue 3 · TypeScript · Tailwind CSS · PHP 8.2 API · SQLite · Docker*
+
+<table>
+  <thead>
+    <tr>
+      <th align="center" width="75%">Vista Desktop</th>
+      <th align="center" width="25%">Vista Smartphone</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" width="75%">
+        <a href="https://akamikbeauty.com">
+          <img src="./assets/projects/akami-desktop.webp" alt="Akami K-Beauty — Vista Desktop" width="100%" />
+        </a>
+      </td>
+      <td align="center" width="25%">
+        <a href="https://akamikbeauty.com">
+          <img src="./assets/projects/akami-mobile.webp" alt="Akami K-Beauty — Vista Smartphone" width="100%" />
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
+---
+
+#### 🧪 Otros proyectos en GitHub
+- [`agentes-antigravity`](https://github.com/juaneliezer13/agentes-antigravity) — Flujos de agentes de IA para automatizar desarrollos en entorno local.
+- [`whatsapp-cloud-api`](https://github.com/juaneliezer13/whatsapp-cloud-api) & [`whatsapp-cloud-frontend`](https://github.com/juaneliezer13/whatsapp-cloud-frontend) — Servidor e interfaz para integración con WhatsApp Cloud API.
+- [`api-nestjs-ddd`](https://github.com/juaneliezer13/api-nestjs-ddd) — API en NestJS aplicando Arquitectura Hexagonal (DDD).
+
+---
+
+### 📫 Contacto
+- 💼 **LinkedIn:** [linkedin.com/in/juaneliezer23](https://www.linkedin.com/in/juaneliezer23/)
+- 📧 **Email:** [juaneliezer13@gmail.com](mailto:juaneliezer13@gmail.com)
