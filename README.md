@@ -19,9 +19,34 @@ Construyo aplicaciones web escalables, APIs, microservicios e integraciones de n
 Sistema web de rastreo logístico y gestión técnica de generadores eléctricos industriales. Incluye panel administrativo, portal de clientes, tracking público en tiempo real por checkpoints y notificaciones automáticas.  
 *Stack: Laravel 12 · Nuxt 4 · Vuetify 3 · PostgreSQL · Docker · AWS EC2*
 
-| Panel de Control | Rastreo por Serial y Timeline |
-| :---: | :---: |
-| [![BaiFa Dashboard](https://raw.githubusercontent.com/juaneliezer13/baifa-docs/main/prototypes-and-screenshots/01_dashboard.png)](https://tracking.baifa.com.ve) | [![BaiFa Tracking](https://raw.githubusercontent.com/juaneliezer13/baifa-docs/main/prototypes-and-screenshots/07_rastrear_timeline_detalle.png)](https://tracking.baifa.com.ve) |
+<table>
+  <thead>
+    <tr>
+      <th align="center" width="33%">Inicio de Sesión</th>
+      <th align="center" width="33%">Panel de Control</th>
+      <th align="center" width="33%">Portal de Clientes</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td align="center" width="33%">
+        <a href="https://tracking.baifa.com.ve">
+          <img src="./assets/projects/baifa-login.png" alt="BaiFa Power Tracking — Inicio de Sesión" width="100%" />
+        </a>
+      </td>
+      <td align="center" width="33%">
+        <a href="https://tracking.baifa.com.ve">
+          <img src="./assets/projects/baifa-dashboard.png" alt="BaiFa Power Tracking — Panel de Control" width="100%" />
+        </a>
+      </td>
+      <td align="center" width="33%">
+        <a href="https://tracking.baifa.com.ve">
+          <img src="./assets/projects/baifa-portal-clientes.png" alt="BaiFa Power Tracking — Portal de Clientes" width="100%" />
+        </a>
+      </td>
+    </tr>
+  </tbody>
+</table>
 
 ---
 
@@ -46,6 +71,16 @@ Vitrina web y catálogo digital SPA de cosmética coreana con diseño editorial 
       <td align="center" width="25%">
         <a href="https://akamikbeauty.com">
           <img src="./assets/projects/akami-mobile.webp" alt="Akami K-Beauty — Vista Smartphone" width="100%" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <th align="center" colspan="2">Mini CMS — Administrar Productos</th>
+    </tr>
+    <tr>
+      <td align="center" colspan="2">
+        <a href="https://akamikbeauty.com">
+          <img src="./assets/projects/akami-admin-productos.png" alt="Akami K-Beauty — Mini CMS Administrar Productos" width="100%" />
         </a>
       </td>
     </tr>
