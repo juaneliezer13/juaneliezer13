@@ -93,6 +93,7 @@ Vitrina web y catálogo digital SPA de cosmética coreana con diseño editorial 
 - [`agentes-antigravity`](https://github.com/juaneliezer13/agentes-antigravity) — Flujos de agentes de IA para automatizar desarrollos en entorno local.
 - [`whatsapp-cloud-api`](https://github.com/juaneliezer13/whatsapp-cloud-api) & [`whatsapp-cloud-frontend`](https://github.com/juaneliezer13/whatsapp-cloud-frontend) — Servidor e interfaz para integración con WhatsApp Cloud API.
 - [`api-nestjs-ddd`](https://github.com/juaneliezer13/api-nestjs-ddd) — API en NestJS aplicando Arquitectura Hexagonal (DDD).
+- [`bdv-scraper`](https://github.com/juaneliezer13/bdv-scraper) — Proyecto experimental (hobby) en Python con Selenium, Beautiful Soup y arquitectura hexagonal para automatización y scraping del Banco de Venezuela.
 
 ---
 
