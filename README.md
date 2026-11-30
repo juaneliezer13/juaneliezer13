@@ -98,5 +98,7 @@ Vitrina web y catálogo digital SPA de cosmética coreana con diseño editorial 
 ---
 
 ### 📫 Contacto
+- 🌐 **Portafolio:** [batdev.lat/me](https://batdev.lat/me)
+- 📄 **CV:** [Ver Currículum Vitae (Google Drive)](https://drive.google.com/file/d/1zwUO36G7PhucchyOTKbzVvCtuvrU6tzj/view?usp=sharing)
 - 💼 **LinkedIn:** [linkedin.com/in/juaneliezer23](https://www.linkedin.com/in/juaneliezer23/)
 - 📧 **Email:** [juaneliezer13@gmail.com](mailto:juaneliezer13@gmail.com)
