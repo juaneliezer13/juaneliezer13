@@ -15,7 +15,7 @@ Construyo aplicaciones web escalables, APIs, microservicios e integraciones de n
 
 ### 🚀 Proyectos Destacados
 
-#### ⚡ [BaiFa Power Tracking](https://tracking.baifa.com.ve)
+#### ⚡ [BaiFa Power Tracking](https://tracking.baifa.com.ve) · [📘 Manual de Usuario (PDF)](https://github.com/juaneliezer13/baifa-docs/blob/main/informes/MANUAL_USUARIO_BAIFA_v1.0.8.pdf)
 Sistema web de rastreo logístico y gestión técnica de generadores eléctricos industriales. Incluye panel administrativo, portal de clientes, tracking público en tiempo real por checkpoints y notificaciones automáticas.  
 *Stack: Laravel 12 · Nuxt 4 · Vuetify 3 · PostgreSQL · Docker · AWS EC2*
 
